@@ -31,7 +31,6 @@ Event-Management-System/
 │── *.php
 │── eventmanagement.sql
 └── README.md
-```
 
 ## Installation Guide
 
@@ -72,8 +71,6 @@ http://localhost/Event-Management-System
 
 **B.Tech Computer Science and Engineering (Data Science)**
 
----
 
-## License
 
 This project was developed for **academic and educational purposes**.
